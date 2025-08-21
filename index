@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Profil Saya</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>Halo, Saya Belajar Coding!</h1>
+        <p>Ini adalah website sederhana pertama saya.</p>
+    </header>
+
+    <section>
+        <h2>Tentang Saya</h2>
+        <p>Saya sedang belajar HTML, CSS, dan JavaScript. Ini seru banget!</p>
+    </section>
+
+    <button onclick="tampilkanPesan()">Klik Saya</button>
+
+    <footer>
+        <p>© 2025 - Dibuat dengan semangat belajar.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
